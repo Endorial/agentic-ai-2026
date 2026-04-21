@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    font-feature-settings: 'ss01', 'cv11';
+  }
+
+  body {
+    @apply bg-bg text-ink font-sans text-body;
+  }
+
+  ::selection {
+    background: #FEF3C7;
+    color: #0A0A0A;
+  }
+
+  /* Subtle, always-visible focus for keyboard users. */
+  :focus-visible {
+    @apply outline-none ring-2 ring-ink ring-offset-2 ring-offset-bg;
+  }
+
+  /* Default heading reset — components apply their own sizing. */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif text-ink;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@layer utilities {
+  .section-y {
+    @apply py-24 md:py-32;
+  }
+
+  .hairline {
+    @apply border-t border-border;
+  }
+
+  /* Gradient fade used in hero backdrop — very subtle. */
+  .bg-lumen-veil {
+    background-image:
+      radial-gradient(
+        ellipse 80% 50% at 50% -20%,
+        rgba(217, 119, 6, 0.06),
+        transparent 70%
+      );
+  }
+}

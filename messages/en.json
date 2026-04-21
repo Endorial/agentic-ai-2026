@@ -1,0 +1,169 @@
+{
+  "meta": {
+    "title": "Lumen Automations — AI automation for modern businesses",
+    "description": "Lumen Automations designs, builds, and operates custom AI-powered automations that replace repetitive manual work across sales, operations, finance, and support."
+  },
+  "nav": {
+    "services": "Services",
+    "process": "Process",
+    "about": "About",
+    "faq": "FAQ",
+    "cta": "Book a consultation"
+  },
+  "hero": {
+    "eyebrow": "Business automation · Powered by AI",
+    "headline": "Automate the work that's slowing your business down.",
+    "subhead": "Lumen Automations partners with growing companies to replace repetitive manual processes with reliable, AI-powered workflows — so your team can focus on what actually drives the business forward.",
+    "primaryCta": "Book a consultation",
+    "secondaryCta": "Explore our services",
+    "trustLabel": "Purpose-built automations for sales, operations, finance, and customer support teams."
+  },
+  "valueProps": {
+    "a": {
+      "title": "Custom to your workflows",
+      "body": "Every automation is designed around your exact processes, tools, and team — not a generic template."
+    },
+    "b": {
+      "title": "Integrates with your stack",
+      "body": "We connect the systems you already run — CRM, ERP, spreadsheets, email, databases — without forcing a migration."
+    },
+    "c": {
+      "title": "Humans in the loop",
+      "body": "AI handles the volume; your team stays in control of the decisions that matter, with clear oversight and audit trails."
+    },
+    "d": {
+      "title": "You own everything",
+      "body": "Code, data, and infrastructure stay yours. No vendor lock-in, no surprise subscriptions, no opaque black boxes."
+    }
+  },
+  "services": {
+    "eyebrow": "Services",
+    "headline": "End-to-end AI automation for your business.",
+    "subhead": "Each engagement is scoped around a measurable outcome: hours recovered, revenue captured, or a process that finally scales without adding headcount.",
+    "items": {
+      "agentic": {
+        "title": "Business process automation",
+        "body": "Replace manual, repetitive work across sales, operations, finance, and support with reliable AI-powered workflows that run on their own schedule."
+      },
+      "process": {
+        "title": "Intelligent AI agents",
+        "body": "Deploy autonomous agents that handle multi-step tasks across your tools — research, drafting, triage, follow-ups — with human review where it counts."
+      },
+      "integrations": {
+        "title": "Systems integration",
+        "body": "Connect your CRM, ERP, data warehouse, and communication tools into unified, automated workflows with durable and observable integrations."
+      },
+      "strategy": {
+        "title": "Automation strategy & audit",
+        "body": "A focused two-week engagement to assess your operations, rank automation opportunities by ROI, and deliver a clear implementation roadmap."
+      }
+    }
+  },
+  "process": {
+    "eyebrow": "Process",
+    "headline": "A focused engagement with lasting impact.",
+    "subhead": "Most Lumen projects reach production in four to six weeks. From there, we stay on to measure, optimize, and expand the system as your business grows.",
+    "steps": {
+      "discover": {
+        "num": "01",
+        "title": "Assessment",
+        "duration": "Week 1",
+        "body": "We analyze your current workflows, interview the teams affected, and identify the automations with the clearest return on investment. You receive a prioritized opportunity map."
+      },
+      "design": {
+        "num": "02",
+        "title": "Solution design",
+        "duration": "Week 2",
+        "body": "We architect the automation end to end: agent behavior, data flows, integrations, oversight controls, and success metrics. You approve the scope before a line of code is written."
+      },
+      "deploy": {
+        "num": "03",
+        "title": "Implementation",
+        "duration": "Weeks 3–4",
+        "body": "We build, test, and deploy the solution to your infrastructure, run it alongside your team on real work, and iterate until it's delivering measurable results."
+      },
+      "evolve": {
+        "num": "04",
+        "title": "Operation & optimization",
+        "duration": "Ongoing",
+        "body": "We monitor performance, refine the system, and extend its capabilities as new opportunities emerge. Simple monthly retainer, no long-term commitment."
+      }
+    }
+  },
+  "about": {
+    "eyebrow": "About Lumen",
+    "headline": "An independent automation studio.",
+    "body": "Lumen Automations is a specialist studio focused on one thing: building AI automations that reliably run in production. We've spent the last decade shipping business-critical software at startups and scale-ups, and we started Lumen because we kept meeting teams drowning in manual work that a well-designed automation could eliminate in a matter of weeks. We work directly with founders, operators, and leadership — no account managers, no oversized teams.",
+    "founders": {
+      "a": {
+        "name": "Founder One",
+        "role": "Engineering & Delivery",
+        "bio": "Over a decade building production systems in TypeScript, .NET, and Node. Leads technical architecture and implementation."
+      },
+      "b": {
+        "name": "Founder Two",
+        "role": "Strategy & Operations",
+        "bio": "Background in business operations and product strategy. Leads client engagements, scopes projects, and ensures measurable outcomes."
+      }
+    }
+  },
+  "faq": {
+    "eyebrow": "Frequently asked",
+    "headline": "Answers, up front.",
+    "items": {
+      "q1": {
+        "q": "How long does a typical engagement take?",
+        "a": "Most projects reach production in four to six weeks from kickoff. Smaller, well-scoped automations can ship in two to three. We always start with a clear timeline and fixed scope."
+      },
+      "q2": {
+        "q": "What does it cost?",
+        "a": "Engagements begin at a fixed fee for the first automation delivered to production. Most clients then continue on a modest monthly retainer for ongoing optimization and new automations."
+      },
+      "q3": {
+        "q": "Do we need an in-house technical team?",
+        "a": "No. We work directly with founders, operators, and non-technical stakeholders. If you have engineers, we collaborate closely — the solution is always designed to be handed over cleanly."
+      },
+      "q4": {
+        "q": "Who owns the code, data, and infrastructure?",
+        "a": "You do. Everything ships to your repositories, runs on your infrastructure or a vendor of your choice, and your data never leaves systems you control."
+      },
+      "q5": {
+        "q": "Which technologies and models do you use?",
+        "a": "We select tools based on the problem. Typical stack: TypeScript, .NET, Node, Next.js, and Python, alongside major LLM providers including Anthropic, OpenAI, and Google — integrated with whichever CRM, ERP, and data platforms you already use."
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Start the conversation",
+    "headline": "Tell us about the processes you want to automate.",
+    "subhead": "Share a few details about the manual work holding your team back. We'll respond within one business day with an initial assessment and next steps.",
+    "calendlyLabel": "Prefer a conversation? Book a 30-minute consultation.",
+    "form": {
+      "name": "Full name",
+      "email": "Work email",
+      "company": "Company",
+      "message": "What would you like to automate?",
+      "messagePlaceholder": "A short description of the process is plenty to start.",
+      "submit": "Send message",
+      "submitting": "Sending…",
+      "successTitle": "Message received.",
+      "successBody": "Thank you. We'll respond within one business day with an initial assessment. For urgent matters, please book a consultation directly.",
+      "errorTitle": "Something went wrong.",
+      "errorBody": "Please try again, or email us directly at hello@lumenautomations.com."
+    },
+    "validation": {
+      "name": "Please enter your full name.",
+      "email": "Please enter a valid work email.",
+      "company": "Please enter your company.",
+      "message": "Please describe the process in at least a sentence or two."
+    }
+  },
+  "footer": {
+    "blurb": "Lumen Automations is an independent studio delivering custom AI automations for growing businesses.",
+    "contact": "Contact",
+    "book": "Book a consultation",
+    "follow": "Follow",
+    "rights": "All rights reserved.",
+    "built": "Built with Next.js. Deployed on Vercel."
+  }
+}
