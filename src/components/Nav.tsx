@@ -21,10 +21,10 @@ export function Nav() {
   }, []);
 
   const links = [
-    { href: '#services', label: t('services') },
-    { href: '#process', label: t('process') },
-    { href: '#about', label: t('about') },
-    { href: '#faq', label: t('faq') }
+    { href: '/#outcomes', label: t('outcomes') },
+    { href: '/#problems', label: t('services') },
+    { href: '/#process', label: t('process') },
+    { href: '/#faq', label: t('faq') }
   ];
 
   return (
@@ -32,18 +32,18 @@ export function Nav() {
       className={cn(
         'sticky top-0 z-40 w-full transition-all duration-200 ease-premium',
         scrolled
-          ? 'bg-bg/80 backdrop-blur-md border-b border-border'
+          ? 'border-b border-border bg-bg/80 backdrop-blur-md'
           : 'bg-transparent'
       )}
     >
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6 md:px-8">
+      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6 md:px-8">
         <Link href="/" aria-label="Lumen Automations — home">
           <Logo />
         </Link>
 
         <nav
           aria-label="Primary"
-          className="hidden items-center gap-8 md:flex"
+          className="hidden items-center gap-4 sm:flex md:gap-8"
         >
           {links.map((l) => (
             <a
@@ -56,13 +56,14 @@ export function Nav() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-4">
+        <div className="flex shrink-0 items-center gap-2 sm:gap-4">
           <LocaleSwitcher className="hidden sm:inline-flex" />
           <ButtonLink
             href={siteConfig.calendlyUrl}
             external
             size="sm"
             variant="primary"
+            className="text-small sm:text-body"
           >
             {t('cta')}
           </ButtonLink>

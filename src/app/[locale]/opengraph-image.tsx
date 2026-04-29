@@ -1,8 +1,8 @@
 import { ImageResponse } from 'next/og';
 import { getTranslations } from 'next-intl/server';
-import { routing } from '@/i18n/routing';
 
-export const alt = 'Lumen Automations — AI automation for modern businesses';
+export const alt =
+  'Lumen Automations — Automation for growing businesses';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
@@ -13,6 +13,8 @@ export default async function OpengraphImage({
 }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'meta' });
+
+  const ogTitle = t('ogImageTitle');
 
   return new ImageResponse(
     (
@@ -67,7 +69,7 @@ export default async function OpengraphImage({
         <div style={{ display: 'flex', flexDirection: 'column', gap: 24 }}>
           <p
             style={{
-              fontSize: 60,
+              fontSize: 56,
               lineHeight: 1.1,
               color: '#0A0A0A',
               letterSpacing: '-0.02em',
@@ -76,7 +78,7 @@ export default async function OpengraphImage({
               fontFamily: 'Georgia, serif'
             }}
           >
-            {t('title')}
+            {ogTitle}
           </p>
         </div>
 
@@ -90,7 +92,7 @@ export default async function OpengraphImage({
           }}
         >
           <span>lumenautomations.com</span>
-          <span>Business automation · Powered by AI</span>
+          <span>Automation for growing businesses</span>
         </div>
       </div>
     ),

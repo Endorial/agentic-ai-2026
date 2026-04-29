@@ -1,9 +1,11 @@
+'use client';
+
 import { useTranslations } from 'next-intl';
 import { Container } from '../ui/Container';
 import { Section } from '../ui/Section';
 import { Plus } from 'lucide-react';
 
-const items = ['q1', 'q2', 'q3', 'q4', 'q5'] as const;
+const items = ['q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q7'] as const;
 
 export function Faq() {
   const t = useTranslations('faq');
@@ -23,10 +25,7 @@ export function Faq() {
 
           <div className="divide-y divide-border border-t border-border">
             {items.map((key) => (
-              <details
-                key={key}
-                className="group py-6"
-              >
+              <details key={key} className="group py-6">
                 <summary className="flex cursor-pointer list-none items-start justify-between gap-6 text-ink">
                   <span className="font-medium text-body">
                     {t(`items.${key}.q`)}

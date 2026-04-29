@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { Inter, Instrument_Serif, JetBrains_Mono } from 'next/font/google';
 import { NextIntlClientProvider } from 'next-intl';
-import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing, isLocale } from '@/i18n/routing';
 import { siteConfig } from '@/lib/site-config';
@@ -95,6 +95,7 @@ export default async function LocaleLayout({
 
   // Enables static rendering for this locale.
   setRequestLocale(locale);
+  const messages = await getMessages();
 
   return (
     <html
@@ -102,7 +103,7 @@ export default async function LocaleLayout({
       className={`${inter.variable} ${instrumentSerif.variable} ${jetbrainsMono.variable}`}
     >
       <body className="min-h-screen antialiased">
-        <NextIntlClientProvider>
+        <NextIntlClientProvider locale={locale} messages={messages}>
           {/* Skip-to-content for screen readers and keyboard users */}
           <a
             href="#main"

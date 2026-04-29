@@ -1,21 +1,17 @@
+'use client';
+
 import { useTranslations } from 'next-intl';
 import { Container } from '../ui/Container';
 import { Section } from '../ui/Section';
 import { Card } from '../ui/Card';
-import { Bot, Workflow, PlugZap, Compass } from 'lucide-react';
 
-const items = [
-  { key: 'agentic', Icon: Bot },
-  { key: 'process', Icon: Workflow },
-  { key: 'integrations', Icon: PlugZap },
-  { key: 'strategy', Icon: Compass }
-] as const;
+const keys = ['a', 'b', 'c', 'd', 'e', 'f', 'g'] as const;
 
-export function Services() {
-  const t = useTranslations('services');
+export function Outcomes() {
+  const t = useTranslations('outcomes');
 
   return (
-    <Section id="services">
+    <Section id="outcomes">
       <Container>
         <div className="max-w-3xl">
           <p className="text-micro font-medium uppercase tracking-[0.08em] text-ink-muted">
@@ -27,15 +23,9 @@ export function Services() {
           </p>
         </div>
 
-        <div className="mt-14 grid gap-6 md:grid-cols-2">
-          {items.map(({ key, Icon }) => (
+        <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {keys.map((key) => (
             <Card key={key}>
-              <div
-                className="mb-6 inline-flex h-10 w-10 items-center justify-center rounded-md bg-surface-muted text-ink"
-                aria-hidden="true"
-              >
-                <Icon className="h-5 w-5" />
-              </div>
               <h3 className="font-serif text-h3 text-ink">
                 {t(`items.${key}.title`)}
               </h3>

@@ -1,153 +1,212 @@
 {
   "meta": {
-    "title": "Lumen Automations — AI automation for modern businesses",
-    "description": "Lumen Automations designs, builds, and operates custom AI-powered automations that replace repetitive manual work across sales, operations, finance, and support."
+    "title": "Lumen Automations — Automation for Growing Businesses",
+    "description": "Lumen builds practical systems that capture leads, automate follow-up, reduce manual admin work, and keep your business running more consistently without relying on memory.",
+    "ogImageTitle": "Fix Broken Workflows. Then Automate Them."
   },
   "nav": {
-    "services": "Services",
-    "process": "Process",
-    "about": "About",
+    "outcomes": "Outcomes",
+    "services": "What we fix",
+    "process": "How it works",
     "faq": "FAQ",
-    "cta": "Book a consultation"
+    "cta": "Book a Strategy Call"
   },
   "hero": {
-    "eyebrow": "Business automation · Powered by AI",
-    "headline": "Automate the work that's slowing your business down.",
-    "subhead": "Lumen Automations partners with growing companies to replace repetitive manual processes with reliable, AI-powered workflows — so your team can focus on what actually drives the business forward.",
-    "primaryCta": "Book a consultation",
-    "secondaryCta": "Explore our services",
-    "trustLabel": "Purpose-built automations for sales, operations, finance, and customer support teams."
+    "eyebrow": "Lumen Automations",
+    "headlineLead": "Fix Broken Workflows.",
+    "headlineEmph": "Then Automate Them.",
+    "subhead": "Lumen builds practical systems that capture leads, automate follow-up, reduce manual admin work, and keep your business running more consistently without relying on memory.",
+    "wins": {
+      "a": "⚡ Faster lead response",
+      "b": "📈 More consistent operations",
+      "c": "🧩 Less manual admin"
+    },
+    "primaryCta": "Book a Strategy Call",
+    "secondaryCta": "View Services",
+    "taglineA": "Most businesses start with one bottleneck, fix it properly, then build from there.",
+    "taglineB": "We do not just build it. We make sure it keeps working.",
+    "scrollHint": "Scroll to explore"
   },
-  "valueProps": {
-    "a": {
-      "title": "Custom to your workflows",
-      "body": "Every automation is designed around your exact processes, tools, and team — not a generic template."
-    },
-    "b": {
-      "title": "Integrates with your stack",
-      "body": "We connect the systems you already run — CRM, ERP, spreadsheets, email, databases — without forcing a migration."
-    },
-    "c": {
-      "title": "Humans in the loop",
-      "body": "AI handles the volume; your team stays in control of the decisions that matter, with clear oversight and audit trails."
-    },
-    "d": {
-      "title": "You own everything",
-      "body": "Code, data, and infrastructure stay yours. No vendor lock-in, no surprise subscriptions, no opaque black boxes."
+  "outcomes": {
+    "eyebrow": "Real outcomes",
+    "headline": "What Usually Improves First",
+    "subhead": "When the workflow gets cleaner, the business usually feels better fast. These are the practical improvements most clients care about first.",
+    "items": {
+      "a": {
+        "title": "⚡ Faster lead response",
+        "body": "Inquiries get contacted quickly so prospects do not drift to the next company."
+      },
+      "b": {
+        "title": "📲 Fewer missed opportunities",
+        "body": "Missed calls, form fills, and follow-ups stop slipping through the cracks."
+      },
+      "c": {
+        "title": "🧩 Less manual work",
+        "body": "Repetitive admin gets reduced so the team can focus on actual revenue-producing work."
+      },
+      "d": {
+        "title": "📊 Better visibility",
+        "body": "Leads, activity, next steps, and pipeline movement are easier to see in one place."
+      },
+      "e": {
+        "title": "Built around real bottlenecks",
+        "body": "We start with what is being missed, delayed, or handled inconsistently — not with trendy software."
+      },
+      "f": {
+        "title": "Designed for day-to-day use",
+        "body": "The goal is not just automation. The goal is a smoother business your team can actually rely on."
+      },
+      "g": {
+        "title": "Made to keep working",
+        "body": "We support, refine, and maintain the workflows so they stay useful as the business changes."
+      }
     }
   },
-  "services": {
-    "eyebrow": "Services",
-    "headline": "End-to-end AI automation for your business.",
-    "subhead": "Each engagement is scoped around a measurable outcome: hours recovered, revenue captured, or a process that finally scales without adding headcount.",
+  "problems": {
+    "eyebrow": "What we fix",
+    "headline": "The Workflow Problems That Usually Cost the Most",
+    "subhead": "Most businesses do not have a tool problem. They have a workflow problem. Leads get missed, follow-up is inconsistent, scheduling slows down, and too much depends on memory.",
     "items": {
-      "agentic": {
-        "title": "Business process automation",
-        "body": "Replace manual, repetitive work across sales, operations, finance, and support with reliable AI-powered workflows that run on their own schedule."
+      "leads": {
+        "icon": "🎯",
+        "title": "Leads Get Contacted Immediately — Not Hours Later",
+        "body": "Capture, route, and respond to new inquiries before they go cold or get forgotten.",
+        "bullet1": "Faster lead capture",
+        "bullet2": "Cleaner handoff"
       },
-      "process": {
-        "title": "Intelligent AI agents",
-        "body": "Deploy autonomous agents that handle multi-step tasks across your tools — research, drafting, triage, follow-ups — with human review where it counts."
+      "calls": {
+        "icon": "📲",
+        "title": "Missed Calls Turn Into Conversations",
+        "body": "Instant follow-up helps missed calls become booked appointments instead of lost revenue.",
+        "bullet1": "Automatic response",
+        "bullet2": "Booking links included"
       },
-      "integrations": {
-        "title": "Systems integration",
-        "body": "Connect your CRM, ERP, data warehouse, and communication tools into unified, automated workflows with durable and observable integrations."
+      "ai": {
+        "icon": "🤖",
+        "title": "AI Gets Used Where It Actually Saves Time",
+        "body": "Use AI-assisted intake, routing, and response systems where they improve speed and consistency.",
+        "bullet1": "Pre-qualify leads",
+        "bullet2": "Reduce wasted follow-up"
       },
-      "strategy": {
-        "title": "Automation strategy & audit",
-        "body": "A focused two-week engagement to assess your operations, rank automation opportunities by ROI, and deliver a clear implementation roadmap."
+      "scheduling": {
+        "icon": "📅",
+        "title": "Scheduling Stops Creating Friction",
+        "body": "Reduce back-and-forth and make it easier for customers to book without delays.",
+        "bullet1": "Less friction",
+        "bullet2": "Cleaner booking flow"
       }
     }
   },
   "process": {
-    "eyebrow": "Process",
-    "headline": "A focused engagement with lasting impact.",
-    "subhead": "Most Lumen projects reach production in four to six weeks. From there, we stay on to measure, optimize, and expand the system as your business grows.",
+    "eyebrow": "How it works",
+    "headline": "Start With the Bottleneck, Not More Software",
+    "subhead": "If the process is unclear or inconsistent, automation just makes the mess move faster. We fix the workflow first, then build around it.",
     "steps": {
-      "discover": {
-        "num": "01",
-        "title": "Assessment",
-        "duration": "Week 1",
-        "body": "We analyze your current workflows, interview the teams affected, and identify the automations with the clearest return on investment. You receive a prioritized opportunity map."
+      "bottleneck": {
+        "num": "1",
+        "title": "Find the Bottleneck",
+        "body": "We identify where leads, communication, scheduling, or admin work are slowing things down or getting dropped."
       },
-      "design": {
-        "num": "02",
-        "title": "Solution design",
-        "duration": "Week 2",
-        "body": "We architect the automation end to end: agent behavior, data flows, integrations, oversight controls, and success metrics. You approve the scope before a line of code is written."
+      "build": {
+        "num": "2",
+        "title": "Build the Right System",
+        "body": "We design a cleaner process and automate the parts that should be automatic using the tools you already rely on."
       },
-      "deploy": {
-        "num": "03",
-        "title": "Implementation",
-        "duration": "Weeks 3–4",
-        "body": "We build, test, and deploy the solution to your infrastructure, run it alongside your team on real work, and iterate until it's delivering measurable results."
-      },
-      "evolve": {
-        "num": "04",
-        "title": "Operation & optimization",
-        "duration": "Ongoing",
-        "body": "We monitor performance, refine the system, and extend its capabilities as new opportunities emerge. Simple monthly retainer, no long-term commitment."
+      "maintain": {
+        "num": "3",
+        "title": "Keep It Running",
+        "body": "We monitor, improve, and support the system as your business grows and changes."
       }
     }
   },
-  "about": {
-    "eyebrow": "About Lumen",
-    "headline": "An independent automation studio.",
-    "body": "Lumen Automations is a specialist studio focused on one thing: building AI automations that reliably run in production. We've spent the last decade shipping business-critical software at startups and scale-ups, and we started Lumen because we kept meeting teams drowning in manual work that a well-designed automation could eliminate in a matter of weeks. We work directly with founders, operators, and leadership — no account managers, no oversized teams.",
-    "founders": {
-      "a": {
-        "name": "Founder One",
-        "role": "Engineering & Delivery",
-        "bio": "Over a decade building production systems in TypeScript, .NET, and Node. Leads technical architecture and implementation."
+  "examples": {
+    "eyebrow": "Examples",
+    "headline": "What This Looks Like in Practice",
+    "subhead": "These are not just ideas. These are the kinds of systems Lumen builds to make real businesses run smoother.",
+    "cta": "See How This Could Work for Your Business →",
+    "items": {
+      "missedCall": {
+        "title": "Missed Call Recovery",
+        "flow": "Missed Call → Instant Text → Booking Link → Appointment Booked"
       },
-      "b": {
-        "name": "Founder Two",
-        "role": "Strategy & Operations",
-        "bio": "Background in business operations and product strategy. Leads client engagements, scopes projects, and ensures measurable outcomes."
+      "leadCapture": {
+        "title": "Website Lead Capture",
+        "flow": "Website Form → CRM Lead → Auto-Reply → Follow-Up Sequence"
+      },
+      "appointment": {
+        "title": "Appointment Flow",
+        "flow": "New Appointment → Confirmation Email → Reminder Text → Reduced No-Shows"
+      },
+      "review": {
+        "title": "Review Request Automation",
+        "flow": "Completed Job → Review Request → Google Review Link → Reputation Growth"
+      },
+      "pipeline": {
+        "title": "Custom Lead and Pipeline System",
+        "flow": "Lead Intake → Status Tracking → Team Handoff → Follow-Up Visibility"
+      },
+      "aiRouting": {
+        "title": "AI Intake and Routing",
+        "flow": "New Inquiry → Qualification → Smart Routing → Faster Next Step"
       }
     }
   },
   "faq": {
-    "eyebrow": "Frequently asked",
-    "headline": "Answers, up front.",
+    "eyebrow": "FAQ",
+    "headline": "Straight Answers",
     "items": {
       "q1": {
-        "q": "How long does a typical engagement take?",
-        "a": "Most projects reach production in four to six weeks from kickoff. Smaller, well-scoped automations can ship in two to three. We always start with a clear timeline and fixed scope."
+        "q": "What exactly is a business automation?",
+        "a": "An automation is a set of rules that connects your apps and triggers actions automatically without someone manually doing each step."
       },
       "q2": {
-        "q": "What does it cost?",
-        "a": "Engagements begin at a fixed fee for the first automation delivered to production. Most clients then continue on a modest monthly retainer for ongoing optimization and new automations."
+        "q": "How do I know if my business is ready for automation?",
+        "a": "If you have one repeatable workflow that is costing time, consistency, or missed opportunities, that is usually enough to start. We do not recommend trying to automate everything at once."
       },
       "q3": {
-        "q": "Do we need an in-house technical team?",
-        "a": "No. We work directly with founders, operators, and non-technical stakeholders. If you have engineers, we collaborate closely — the solution is always designed to be handed over cleanly."
+        "q": "Do I need to buy new software or switch platforms?",
+        "a": "Usually not. We build around the tools you already use whenever possible."
       },
       "q4": {
-        "q": "Who owns the code, data, and infrastructure?",
-        "a": "You do. Everything ships to your repositories, runs on your infrastructure or a vendor of your choice, and your data never leaves systems you control."
+        "q": "How long does setup usually take?",
+        "a": "Most common systems can be built and launched within 5 to 10 business days after kickoff."
       },
       "q5": {
-        "q": "Which technologies and models do you use?",
-        "a": "We select tools based on the problem. Typical stack: TypeScript, .NET, Node, Next.js, and Python, alongside major LLM providers including Anthropic, OpenAI, and Google — integrated with whichever CRM, ERP, and data platforms you already use."
+        "q": "What is included in ongoing maintenance?",
+        "a": "Ongoing plans cover monitoring, troubleshooting, bug fixes, and minor updates to live workflows. Additional workflows, major revisions, new integrations, and larger custom requests are billed separately based on scope and complexity."
+      },
+      "q6": {
+        "q": "Do you use AI in the systems?",
+        "a": "Yes, when it makes sense. We use AI for drafting replies, classifying leads, summarizing inputs, or routing work."
+      },
+      "q7": {
+        "q": "Can I cancel my monthly plan?",
+        "a": "Yes. Monthly plans can be cancelled with 30 days notice."
       }
     }
   },
+  "nextStep": {
+    "eyebrow": "Next Step",
+    "headline": "Start With One Workflow That Needs Fixing",
+    "subhead": "If you are losing leads, dealing with too much manual follow-up, or relying too much on memory, Lumen can help identify the bottleneck and build a smarter system around it.",
+    "aboutCta": "About Lumen",
+    "bookCta": "Book Your Strategy Call"
+  },
   "contact": {
-    "eyebrow": "Start the conversation",
-    "headline": "Tell us about the processes you want to automate.",
-    "subhead": "Share a few details about the manual work holding your team back. We'll respond within one business day with an initial assessment and next steps.",
-    "calendlyLabel": "Prefer a conversation? Book a 30-minute consultation.",
+    "eyebrow": "Contact",
+    "headline": "Tell us about the workflows you want to fix.",
+    "subhead": "Share a few details about the manual work holding your team back. We'll respond within one business day with next steps.",
+    "calendlyLabel": "Prefer to talk first? Book a strategy call.",
     "form": {
       "name": "Full name",
       "email": "Work email",
       "company": "Company",
-      "message": "What would you like to automate?",
-      "messagePlaceholder": "A short description of the process is plenty to start.",
+      "message": "What should we know?",
+      "messagePlaceholder": "A short description of the bottleneck is plenty to start.",
       "submit": "Send message",
       "submitting": "Sending…",
       "successTitle": "Message received.",
-      "successBody": "Thank you. We'll respond within one business day with an initial assessment. For urgent matters, please book a consultation directly.",
+      "successBody": "Thank you. We'll respond within one business day. For urgent matters, book a call directly.",
       "errorTitle": "Something went wrong.",
       "errorBody": "Please try again, or email us directly at hello@lumenautomations.com."
     },
@@ -155,13 +214,34 @@
       "name": "Please enter your full name.",
       "email": "Please enter a valid work email.",
       "company": "Please enter your company.",
-      "message": "Please describe the process in at least a sentence or two."
+      "message": "Please describe the workflow in at least a sentence or two."
+    }
+  },
+  "aboutPage": {
+    "title": "About",
+    "description": "Learn how Lumen Automations helps growing businesses fix broken workflows and build automation that keeps working."
+  },
+  "about": {
+    "eyebrow": "About Lumen",
+    "headline": "Practical automation for growing businesses.",
+    "body": "Lumen Automations builds workflows that capture leads, automate follow-up, cut manual admin, and keep operations consistent — without relying on memory. We fix the bottleneck first, then automate what should be automated, using the tools you already use whenever possible.",
+    "founders": {
+      "a": {
+        "name": "Founder One",
+        "role": "Engineering & Delivery",
+        "bio": "Over a decade building production systems. Leads technical architecture and implementation."
+      },
+      "b": {
+        "name": "Founder Two",
+        "role": "Strategy & Operations",
+        "bio": "Background in operations and product strategy. Leads client engagements and measurable outcomes."
+      }
     }
   },
   "footer": {
-    "blurb": "Lumen Automations is an independent studio delivering custom AI automations for growing businesses.",
+    "blurb": "Lumen Automations builds practical automation systems for growing businesses.",
     "contact": "Contact",
-    "book": "Book a consultation",
+    "book": "Book a Strategy Call",
     "follow": "Follow",
     "rights": "All rights reserved.",
     "built": "Built with Next.js. Deployed on Vercel."

@@ -2,10 +2,12 @@ import { setRequestLocale } from 'next-intl/server';
 import { Nav } from '@/components/Nav';
 import { Footer } from '@/components/Footer';
 import { Hero } from '@/components/sections/Hero';
-import { Services } from '@/components/sections/Services';
+import { Outcomes } from '@/components/sections/Outcomes';
+import { Problems } from '@/components/sections/Problems';
 import { Process } from '@/components/sections/Process';
-import { About } from '@/components/sections/About';
+import { Examples } from '@/components/sections/Examples';
 import { Faq } from '@/components/sections/Faq';
+import { NextStep } from '@/components/sections/NextStep';
 import { Contact } from '@/components/sections/Contact';
 import { OrganizationJsonLd } from '@/components/StructuredData';
 
@@ -23,10 +25,12 @@ export default async function HomePage({
       <Nav />
       <main id="main">
         <Hero />
-        <Services />
+        <Outcomes />
+        <Problems />
         <Process />
-        <About />
+        <Examples />
         <Faq />
+        <NextStep />
         <Contact />
       </main>
       <Footer />

@@ -1,3 +1,5 @@
+'use client';
+
 import { useTranslations } from 'next-intl';
 import { Container } from '../ui/Container';
 import { Section } from '../ui/Section';

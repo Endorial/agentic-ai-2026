@@ -7,7 +7,7 @@ export const siteConfig = {
   shortName: 'Lumen',
   tagline: 'AI automation studio',
   description:
-    'Lumen Automations designs, builds, and operates custom AI agents and automations for lean teams.',
+    'Lumen builds practical systems that capture leads, automate follow-up, reduce manual admin work, and keep your business running more consistently without relying on memory.',
   url:
     process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, '') ??
     'https://lumenautomations.com',

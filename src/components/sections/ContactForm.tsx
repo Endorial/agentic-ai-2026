@@ -14,11 +14,11 @@ import { Check } from 'lucide-react';
 const initialState: ContactFormState = { status: 'idle' };
 
 function SubmitButton() {
-  const t = useTranslations('contact.form');
+  const t = useTranslations('contact');
   const { pending } = useFormStatus();
   return (
     <Button type="submit" size="md" disabled={pending}>
-      {pending ? t('submitting') : t('submit')}
+      {pending ? t('form.submitting') : t('form.submit')}
     </Button>
   );
 }
